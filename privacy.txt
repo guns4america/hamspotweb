@@ -1,0 +1,61 @@
+HamSpot Programming Engine Privacy Policy
+
+Effective date: December 28, 2026
+
+Introduction
+
+HamSpot Programming Engine is an independently developed companion application for HamSpot, designed to facilitate the programming and configuration of compatible amateur radios.
+
+Information collection
+
+HamSpot Programming Engine does not require users to create an account.
+
+The application accesses radio configuration information necessary to perform its intended functions, including frequencies, channel names, memory settings, radio identification and communication parameters.
+
+Radio configuration information is processed locally on the user's device during normal programming operations.
+
+Device permissions
+
+The application may request access to the following device capabilities:
+
+- USB devices: To communicate with compatible radios and programming cables.
+- Bluetooth and nearby devices: To discover and communicate with compatible wireless programming devices.
+- Location permissions: Where required by older Android versions for Bluetooth device discovery.
+
+These permissions are used to provide radio programming functionality, not to track users' physical locations.
+
+Compatibility reporting
+
+Users may submit compatibility reports through the main HamSpot application. These reports may include radio model information, application versions, diagnostic information and descriptions of programming issues.
+
+Information submitted through HamSpot is governed by the main HamSpot application's privacy policy.
+
+Advertising and data sharing
+
+HamSpot Programming Engine does not display advertisements or sell personal information.
+
+Radio programming information is exchanged with the main HamSpot application and connected radio equipment as necessary to perform user-requested operations.
+
+Data retention and deletion
+
+Locally stored application data can be removed by clearing the application's storage through Android settings or uninstalling the application.
+
+Information voluntarily submitted through HamSpot's compatibility reporting system is subject to the main HamSpot application's data retention and deletion policies.
+
+Data security
+
+The application is designed to limit access to information necessary for its intended functionality. However, no method of electronic storage or communication can guarantee absolute security.
+
+Children's privacy
+
+HamSpot Programming Engine is intended for amateur radio operators and is not specifically directed toward children under the age of 13.
+
+Changes to this privacy policy
+
+This privacy policy may be updated as application features or data handling practices change. The effective date will be revised when changes are made.
+
+Contact
+
+For questions regarding this privacy policy, application privacy practices or data deletion requests, contact the developer at:
+
+[Developer support email address]
