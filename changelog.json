@@ -72,6 +72,23 @@
   },
   {
     "app": "hamspot",
+    "version": "0.9.29",
+    "build": 53,
+    "date": "2026-12-29",
+    "summary": "Safe backup restore and catalog expansion",
+    "notes": [
+      "Backup restore review shows contact and watchlist counts plus included station data.",
+      "Automatic verified pre-restore safety backup, available for export.",
+      "Faster ADIF parsing and background backup processing prevent the temporary UI stall observed in testing.",
+      "Expanded radio and equipment catalog with 21 models and manufacturer references.",
+      "Prevented wrapping in navigation labels on narrow displays."
+    ],
+    "limitations": [
+      "Safety backups merge existing contacts and included station keys; they are not a complete undo."
+    ]
+  },
+  {
+    "app": "hamspot",
     "version": "0.9.28",
     "build": 52,
     "date": "2026-12-29",
