@@ -1,0 +1,224 @@
+[
+  {
+    "app": "engine",
+    "version": "0.28",
+    "build": 28,
+    "date": "2026-12-29",
+    "summary": "Verified nicFW880 USB channel programming",
+    "notes": [
+      "Native nicFW880 USB programming support for the iRadio UV-98.",
+      "Reviewed channel updates, explicit deletion, preserved unlisted settings and full-image readback verification."
+    ],
+    "limitations": [
+      "DCS, power changes and Bluetooth writing for nicFW880 are not enabled.",
+      "New and changed frequencies restricted to the preview's VHF/UHF ranges."
+    ]
+  },
+  {
+    "app": "engine",
+    "version": "0.27",
+    "build": 27,
+    "date": "2026-12-29",
+    "summary": "R8 optimization with preserved Python bridge",
+    "notes": [
+      "R8 release optimization while preserving the Python programming bridge."
+    ],
+    "limitations": []
+  },
+  {
+    "app": "engine",
+    "version": "0.26",
+    "build": 26,
+    "date": "2026-12-28",
+    "summary": "TD-BL-2 Bluetooth programming",
+    "notes": [],
+    "limitations": []
+  },
+  {
+    "app": "engine",
+    "version": "0.22",
+    "build": 22,
+    "date": "2026-12-27",
+    "summary": "Experimental UV-5RH Pro USB writes",
+    "notes": [],
+    "limitations": []
+  },
+  {
+    "app": "engine",
+    "version": "0.21",
+    "build": 21,
+    "date": "2026-12-27",
+    "summary": "Experimental UV-5RH Pro read-only driver",
+    "notes": [],
+    "limitations": []
+  },
+  {
+    "app": "engine",
+    "version": "0.20",
+    "build": 20,
+    "date": "2026-12-27",
+    "summary": "Companion launcher and diagnostics",
+    "notes": [],
+    "limitations": []
+  },
+  {
+    "app": "engine",
+    "version": "0.14",
+    "build": 14,
+    "date": "2026-12-24",
+    "summary": "Expanded experimental radio programming",
+    "notes": [],
+    "limitations": []
+  },
+  {
+    "app": "hamspot",
+    "version": "0.9.28",
+    "build": 52,
+    "date": "2026-12-29",
+    "summary": "iRadio UV-98 nicFW880 channel programming",
+    "notes": [
+      "USB read and write support for iRadio UV-98 running nicFW880 5.18.07.",
+      "Create, edit and explicitly delete channels; independent TX/RX CTCSS and FM/NFM/Auto modes.",
+      "Hardware-tested full-image write verification with original backups."
+    ],
+    "limitations": [
+      "Stock firmware is a separate compatibility case. DCS, power changes and Bluetooth writing for this radio are not enabled.",
+      "New and changed frequencies are limited to the preview's VHF/UHF ranges."
+    ]
+  },
+  {
+    "app": "hamspot",
+    "version": "0.9.27",
+    "build": 51,
+    "date": "2026-12-29",
+    "summary": "Backup integrity and station map improvements",
+    "notes": [],
+    "limitations": []
+  },
+  {
+    "app": "hamspot",
+    "version": "0.9.26",
+    "build": 50,
+    "date": "2026-12-29",
+    "summary": "MeshCore integration and messaging",
+    "notes": [],
+    "limitations": []
+  },
+  {
+    "app": "hamspot",
+    "version": "0.9.25",
+    "build": 49,
+    "date": "2026-12-28",
+    "summary": "Activate optional Play support for open beta",
+    "notes": [],
+    "limitations": []
+  },
+  {
+    "app": "hamspot",
+    "version": "0.9.23",
+    "build": 47,
+    "date": "2026-12-28",
+    "summary": "Reliable QRZ upload queue and Meshtastic beta",
+    "notes": [],
+    "limitations": []
+  },
+  {
+    "app": "hamspot",
+    "version": "0.9.18",
+    "build": 42,
+    "date": "2026-12-28",
+    "summary": "NanoVNA firmware downloads and filter measurements",
+    "notes": [],
+    "limitations": []
+  },
+  {
+    "app": "hamspot",
+    "version": "0.9.17",
+    "build": 41,
+    "date": "2026-12-28",
+    "summary": "Persist PSK Reporter receiver snapshots",
+    "notes": [],
+    "limitations": []
+  },
+  {
+    "app": "hamspot",
+    "version": "0.9.16",
+    "build": 40,
+    "date": "2026-12-27",
+    "summary": "Prominent updates and FT8 recovery diagnostics",
+    "notes": [],
+    "limitations": []
+  },
+  {
+    "app": "hamspot",
+    "version": "0.9.15",
+    "build": 39,
+    "date": "2026-12-27",
+    "summary": "Guided FT8 setup and automatic audio monitoring",
+    "notes": [],
+    "limitations": []
+  },
+  {
+    "app": "hamspot",
+    "version": "0.9.14",
+    "build": 38,
+    "date": "2026-12-27",
+    "summary": "Regional band plans and programming guidance",
+    "notes": [],
+    "limitations": []
+  },
+  {
+    "app": "hamspot",
+    "version": "0.9.13",
+    "build": 37,
+    "date": "2026-12-27",
+    "summary": "Enable experimental UV-5RH Pro USB writes",
+    "notes": [],
+    "limitations": []
+  },
+  {
+    "app": "hamspot",
+    "version": "0.9.12",
+    "build": 36,
+    "date": "2026-12-27",
+    "summary": "Add experimental UV-5RH Pro USB read",
+    "notes": [],
+    "limitations": []
+  },
+  {
+    "app": "hamspot",
+    "version": "0.9.11",
+    "build": 35,
+    "date": "2026-12-27",
+    "summary": "Station grid map and Engine navigation",
+    "notes": [],
+    "limitations": []
+  },
+  {
+    "app": "hamspot",
+    "version": "0.9.10",
+    "build": 34,
+    "date": "2026-12-27",
+    "summary": "Navigation, QRZ, Meshtastic and FT8 safeguards",
+    "notes": [],
+    "limitations": []
+  },
+  {
+    "app": "hamspot",
+    "version": "0.9.9",
+    "build": 33,
+    "date": "2026-12-26",
+    "summary": "FT8 timing, display, CAT recovery and settings improvements",
+    "notes": [],
+    "limitations": []
+  },
+  {
+    "app": "hamspot",
+    "version": "0.9.8",
+    "build": 32,
+    "date": "2026-12-25",
+    "summary": "Native FT8 CAT, QSO automation and local logging",
+    "notes": [],
+    "limitations": []
+  }
+]
