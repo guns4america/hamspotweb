@@ -72,6 +72,34 @@
   },
   {
     "app": "hamspot",
+    "version": "0.9.31",
+    "build": 55,
+    "date": "2026-12-29",
+    "summary": "Modular FT8, logbook and map refactoring",
+    "notes": [
+      "Separated FT8 audio and settings, ADIF codec, dashboard panels, and map rendering to improve maintainability.",
+      "Preserved existing behavior and tightened CAT read validation after disconnect or replacement.",
+      "302 automated tests passed; device regression testing completed."
+    ],
+    "limitations": [
+      "Full FT8 contact verification pending favorable band conditions."
+    ]
+  },
+  {
+    "app": "hamspot",
+    "version": "0.9.30",
+    "build": 54,
+    "date": "2026-12-29",
+    "summary": "One-tap FT8 TX and QRZ duplicate cleanup",
+    "notes": [
+      "One-tap FT8 CQ and reply automatically arm TX after verified guided setup.",
+      "Improved FT8 readiness checks and CAT and audio device identification.",
+      "Remove uploaded local QRZ duplicates with review and confirmation; remote and pending contacts are retained."
+    ],
+    "limitations": []
+  },
+  {
+    "app": "hamspot",
     "version": "0.9.29",
     "build": 53,
     "date": "2026-12-29",
